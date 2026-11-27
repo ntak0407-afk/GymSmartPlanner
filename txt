@@ -1,1 +1,5 @@
 kiet ngu vl
+sửa file xong:
+git add .
+git commit -m "sửa file txt"
+git push -u origin feature/test
