@@ -428,7 +428,10 @@ object FitnessEngine {
 
         fun isTricepsExercise(ex: ExerciseItem): Boolean {
             val n = ex.nameVi.lowercase()
-            return n.contains("triceps") || n.contains("skullcrusher") || n.contains("tay sau")
+            return ex.id in setOf("ar_m2", "ar_c1", "ar_c3", "ar_d3", "ar_b2") ||
+                    n.contains("triceps") ||
+                    n.contains("skullcrusher") ||
+                    n.contains("tay sau")
         }
 
         fun pickArmSpecific(preferredEquip: EquipmentCategory?, isTriceps: Boolean, count: Int): List<ExerciseItem> {
